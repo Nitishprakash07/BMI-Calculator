@@ -1,0 +1,9 @@
+# Byte-compiled / optimized / DLL files
+
+# These files should be ignored by Git
+__pycache__/  # Python cache directory
+*.pyc         # Compiled Python files
+*.pyo         # Optimized Python files
+*.pyd         # Windows DLL files
+.env          # secret keys
+.venv         # Virtual environment directory
